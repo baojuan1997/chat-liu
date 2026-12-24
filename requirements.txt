@@ -1,0 +1,30 @@
+# WeChat Persona Bot - 依赖列表
+# 安装方法: pip install -r requirements.txt
+
+# 核心依赖
+# openai >= 1.0.0  # 如果使用OpenAI API
+# anthropic >= 0.8.0  # 如果使用Claude API
+
+# 可选：向量化和检索增强（大型项目推荐）
+# numpy >= 1.21.0  # 向量计算
+# scikit-learn >= 1.0.0  # TF-IDF等
+
+# 可选：更好的中文分词
+# jieba >= 0.42.1  # 中文分词
+
+# 开发测试
+pytest >= 7.0.0
+pytest-cov >= 4.0.0
+
+# 类型检查（可选）
+mypy >= 1.0.0
+
+# 代码格式化（可选）
+black >= 23.0.0
+isort >= 5.12.0
+flake8 >= 6.0.0
+
+# 注意：
+# 1. 基础功能不需要安装额外包，使用标准库实现
+# 2. 如需使用特定API，请取消对应包的注释
+# 3. 推荐先运行基础版本，再根据需要添加依赖

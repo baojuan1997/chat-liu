@@ -1,0 +1,36 @@
+# secrets & local config
+.env
+.env.*
+!.env.example
+config.json
+!config.example.json
+project.private.config.json
+local.properties
+*.pem
+*.key
+*.ssh-cred.json
+
+# dependencies & cache
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.dart_tool/
+.idea/
+.gradle/
+.cursor/
+.workbuddy/
+
+# binaries & generated artifacts
+*.apk
+*.zip
+*.exe
+*.log
+*.bak*
+.DS_Store
+Thumbs.db
+
+data/fengyuluren.json
+config.json
